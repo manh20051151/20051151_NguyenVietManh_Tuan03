@@ -16,7 +16,6 @@
 <table border="1">
     <thead>
     <tr>
-        <th>ID</th>
         <th>First Name</th>
         <th>Last Name</th>
         <th>Email</th>
@@ -27,7 +26,6 @@
     <tbody>
     <c:forEach var="account" items="${ACCOUNTS}">
         <tr>
-            <td>${account.id}</td>
             <td>${account.firstName}</td>
             <td>${account.lastName}</td>
             <td>${account.email}</td>

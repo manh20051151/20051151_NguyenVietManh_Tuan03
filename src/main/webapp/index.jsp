@@ -9,5 +9,10 @@
 </h1>
 <br/>
 <a href="hello-servlet">Hello Servlet</a>
+<br/>
+<a href="RegisterForm.jsp">Bài 2</a>
+
+<br/>
+<a href="student-registration.jsp">Bài 3</a>
 </body>
 </html>

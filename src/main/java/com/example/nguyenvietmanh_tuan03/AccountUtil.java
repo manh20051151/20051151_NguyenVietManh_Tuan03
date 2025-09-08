@@ -1,11 +1,14 @@
 package com.example.nguyenvietmanh_tuan03;
 
-import jakarta.enterprise.inject.New;
-
-import javax.sql.DataSource;
-import java.sql.*;
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
 import java.util.ArrayList;
 import java.util.List;
+
+import javax.sql.DataSource;
 
 public class AccountUtil {
     private DataSource dataSource;
@@ -43,7 +46,7 @@ public class AccountUtil {
 
     }
     public void addAccount(Account account){
-        String sql = "INSERT INTO account (first_name, last_name, email, password, password, gender) VALUES (?, ?, ?, ?, ?, ?)";
+        String sql = "INSERT INTO account (first_name, last_name, email, password,dateOfBirth, gender) VALUES (?, ?, ?, ?, ?, ?)";
         Connection connection = null;
         PreparedStatement ps = null;
         ResultSet resultSet = null;
